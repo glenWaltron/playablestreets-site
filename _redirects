@@ -1,0 +1,14 @@
+# Cloudflare Pages redirects (old Squarespace URLs)
+/home                      /                                   301
+/home-1                    /                                   301
+/about                     /about-the-playable-streets-team    301
+/psworks                   /coldvoice                          302
+/ps-presents-1             /endling                            302
+/musical-plants-workshops  /the-musical-plants                 301
+/blog/tag/*                /blog                               301
+/blog/category/*           /blog                               301
+/associated-artists-1/tag/*       /associated-artists-1        301
+/associated-artists-1/category/*  /associated-artists-1        301
+/ps-channel-1/blog-post-title-one-2mk5g   /ps-channel-1        301
+/ps-channel-1/blog-post-title-two-cmym7   /ps-channel-1        301
+/ps-channel-1/blog-post-title-four-58dm7  /ps-channel-1        301
