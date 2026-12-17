@@ -174,3 +174,11 @@ details { border-top: 1px solid #ccc; padding: 10px 0; }
 .presented-at ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .presented-at li { border: 1px solid rgba(255,255,255,.55); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: 0.95rem; }
 .card-venues { display: block; margin-top: 4px; font-size: 0.8rem; font-weight: 600; color: var(--purple); }
+
+/* Work pages: image first */
+.work-hero { position: relative; height: 78vh; min-height: 420px; background-size: cover; background-position: center; background-color: #111; }
+.work-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,.4), rgba(0,0,0,0) 30%, rgba(0,0,0,0) 75%, rgba(0,0,0,.3)); }
+.work-hero .hero-tag { font-size: clamp(1.4rem, 3vw, 2.2rem); padding: 10px 28px; }
+.page-work .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 10; max-width: none; }
+.page-work .site-header .menu > li > a, .page-work .site-header .menu summary { color: var(--white); text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+
