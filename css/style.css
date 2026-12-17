@@ -167,3 +167,10 @@ details { border-top: 1px solid #ccc; padding: 10px 0; }
   .works .card-title { font-size: 1.15rem; }
   .works .card-meta { font-size: 0.85rem; }
 }
+
+/* "Presented at" highlight on work pages, and venues on homepage cards */
+.presented-at { background: var(--purple); color: var(--white); border-radius: 8px; padding: 16px 20px; margin: 0 0 1.5em; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.presented-label { font-family: var(--head); font-weight: 700; font-size: 1.3rem; text-transform: uppercase; color: var(--yellow); }
+.presented-at ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.presented-at li { border: 1px solid rgba(255,255,255,.55); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: 0.95rem; }
+.card-venues { display: block; margin-top: 4px; font-size: 0.8rem; font-weight: 600; color: var(--purple); }
