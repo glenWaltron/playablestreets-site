@@ -23,19 +23,11 @@
   </nav>
 </header>
 <main class="home">
-<section class="hero" aria-label="Featured works">
-<!-- Slides are photos for now. Once the Squarespace videos move to Cloudflare Stream (see MIGRATION.md), each slide can hold a muted video loop. -->
-<a class="hero-slide is-on" href="/coldvoice" style="background-image:url(/images/home/b-250712-coldvoice-0669-web.jpg)"><span class="hero-tag">ColdVoice</span></a>
-<a class="hero-slide" href="/the-musical-plants" style="background-image:url(/images/home/low-res-plants-acm-06.jpg)"><span class="hero-tag">The Musical Plants</span></a>
-<a class="hero-slide" href="/reflection" style="background-image:url(/images/home/copy-of-copy-of-fed001-rfl-pho-key01-sml.jpg)"><span class="hero-tag">Reflection</span></a>
-<a class="hero-slide" href="/kidstruments" style="background-image:url(/images/home/161022-kidstruments-mijf22-will.hamiltoncoates-58.jpg)"><span class="hero-tag">Kidstruments</span></a>
+<section class="hero" aria-label="Playable Streets">
+<!-- One big looping video. Until the videos move to Cloudflare Stream (see MIGRATION.md) a still photo stands in.
+     Swap in: <video autoplay muted loop playsinline poster="..."><source src="(Stream URL)" type="video/mp4"></video> -->
+<div class="hero-slide is-on" style="background-image:url(/images/home/b-250712-coldvoice-0669-web.jpg)"></div>
 <div class="hero-title"><h1>Let’s <span>PLAY</span></h1></div>
-<div class="hero-dots">
-<button type="button" aria-label="Show ColdVoice" class="is-on"></button>
-<button type="button" aria-label="Show The Musical Plants"></button>
-<button type="button" aria-label="Show Reflection"></button>
-<button type="button" aria-label="Show Kidstruments"></button>
-</div>
 </section>
 
 <section class="intro">
@@ -108,6 +100,5 @@
     <p class="copyright">© Playable Streets™ Pty Ltd 2025</p>
   </div>
 </footer>
-<script src="/js/hero.js" defer></script>
 </body>
 </html>
